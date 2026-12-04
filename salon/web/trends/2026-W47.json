@@ -1,0 +1,676 @@
+{
+ "id": "2026-W47",
+ "title": "2026년 11월 3주차 미용·뷰티 SNS 마케팅 동향",
+ "period": {
+  "from": "2026-11-16",
+  "to": "2026-11-22"
+ },
+ "published": "2026-11-23",
+ "headline": "수능이 끝나고 수험생 시즌 본격화 — 올리브영은 홍대에 색조 특화 매장(외국인 매출 84%)을 열고, 틱톡샵은 월 9.99달러 멤버십을 시험",
+ "summary": [
+  "11월 19일 수능이 끝나 수험생 할인 시즌이 본격적으로 열렸습니다. 유통가 할인이 대부분 12월 말~내년 1월까지 이어지는 만큼, 미용실도 조건을 분명히 한 수험생 메뉴를 연말까지 꾸준히 알릴 때입니다.",
+  "올리브영이 11월 20일 홍대에 첫 색조 특화 매장을 열었습니다. 올해 홍대 지역 매장은 외국인 매출 비중이 84%, 10~20대 비중이 절반을 넘었습니다. 젊은 층과 외국인이 많은 상권에서는 메이크업과 어울리는 헤어 연출 수요를 노려볼 만합니다.",
+  "틱톡샵은 미국에서 월 9.99달러 '틱톡샵 플러스' 멤버십을 시험 중이고, 블랙프라이데이(11/27)가 다가옵니다. 이번 주 네이버·인스타그램·유튜브에서는 미용 업종에 영향을 줄 새 공식 발표를 찾지 못했습니다."
+ ],
+ "keywords": [
+  {
+   "k": "수능 끝",
+   "why": "11/19 수능 이후 수험생 헤어 수요 본격화",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "k": "수험생 메뉴",
+   "why": "할인 기간·대상 시술·예약 조건을 분명히",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "k": "색조 특화 매장",
+   "why": "올리브영 '컬러 그라운드 홍대' 11/20 개점",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "k": "외국인 84%",
+   "why": "올해 홍대 지역 올리브영 외국인 매출 비중",
+   "src": [
+    4
+   ]
+  },
+  {
+   "k": "틱톡샵 플러스",
+   "why": "미국 월 9.99달러 멤버십 시범 운영",
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "k": "블랙프라이데이 11/27",
+   "why": "광고 경쟁이 가장 치열한 주간",
+   "src": [
+    10
+   ]
+  },
+  {
+   "k": "페이스라인 레이어드",
+   "why": "얼굴 주변에만 층을 내는 F/W 커트",
+   "src": [
+    21,
+    23
+   ]
+  },
+  {
+   "k": "블랙 스트레이트",
+   "why": "컬 없는 블랙 레이어드의 도시적인 무드",
+   "src": [
+    22
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "naver",
+   "name": "네이버 플레이스",
+   "signal": "flat",
+   "points": [
+    "이번 주 네이버 플레이스·지도의 미용 업종 관련 새 공식 발표는 찾지 못했습니다.",
+    "9월에 나온 플레이스 에이전트는 리뷰와 예약 가능 여부를 반영해 장소를 추천하고, 문장 한 번으로 예약 신청까지 받습니다. 수험생 메뉴와 연말 예약 가능 시간을 플레이스에 최신으로 맞춰 두는 것이 가장 확실한 대응입니다."
+   ],
+   "src": [
+    17,
+    1
+   ]
+  },
+  {
+   "id": "instagram",
+   "name": "인스타그램",
+   "signal": "flat",
+   "points": [
+    "업계 정리(11/13)에 따르면 편집 앱 Edits의 실험 기능으로 '캐러셀 편집기'를 시험 중이고, 내가 태그된 게시물을 프로필 그리드에 바로 넣는 기능이 소개됐습니다. 정확한 적용 시기는 나오지 않았습니다.",
+    "스레드는 인스타그램 '친한 친구'와 비슷한 '스레드 친구' 공개 범위를 시험 중이라는 정리가 있습니다(업계 블로그). 이번 주 공식 대형 발표는 없었습니다."
+   ],
+   "src": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "유튜브 쇼츠",
+   "signal": "flat",
+   "points": [
+    "유튜브가 대화형 문장으로 만드는 '맞춤 피드'를 상단 메뉴로 옮기고 있고, 크리에이터에게는 협업 제안별 예상 수수료율을 보여 주는 기능을 소개했습니다. 정확한 적용 시기는 밝히지 않았습니다.",
+    "10월부터 쇼츠 추천에서 남의 영상을 다시 올린 콘텐츠의 노출을 줄이고 있습니다. 매장에서 직접 찍은 원본 영상이 더 유리합니다. 이번 주 쇼츠 관련 새 공식 발표는 찾지 못했습니다."
+   ],
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "틱톡",
+   "signal": "up",
+   "points": [
+    "틱톡샵이 미국에서 가장 충성도 높은 이용자 100만 명 이상에게 월 9.99달러(30일 무료 체험) '틱톡샵 플러스'를 시범 제공하고 있습니다. '플러스' 표시 상품 무료 배송, 즉시 환불, 쿠폰 등이 혜택으로 소개됐습니다.",
+    "미국 블랙프라이데이·사이버먼데이 행사는 11월 11~30일이며, 세포라·얼타 뷰티가 처음으로 틱톡샵에서 연말 시즌을 맞습니다. 국내 틱톡샵 출시 일정은 여전히 없습니다."
+   ],
+   "src": [
+    6,
+    7,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "메타 광고 (인스타·페이스북)",
+   "signal": "flat",
+   "points": [
+    "11월 12일부터 기본으로 켜진 메타 픽셀 '고객 기기에서 전환 측정'이 블랙프라이데이 주간에도 그대로 적용됩니다. 광고 보고서의 예약·구매 수가 늘어 보일 수 있습니다.",
+    "사업자 약관 개정은 11월 5일 보류된 상태 그대로인데, 일부 블로그에는 아직 '11월 20일 시행'이 남아 있어 혼동하기 쉽습니다. 정지 사진을 짧은 영상으로 바꿔 주는 Advantage+ 이미지 애니메이션 확대 소식도 업계 블로그에 소개됐습니다."
+   ],
+   "src": [
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "hair": {
+  "colors": [
+   {
+    "name": "딥 블랙",
+    "hex": "#15110f"
+   },
+   {
+    "name": "에스프레소 브루넷",
+    "hex": "#2e1f19"
+   },
+   {
+    "name": "캐시미어 브루넷",
+    "hex": "#6b4a36",
+    "hex2": "#b08a68"
+   },
+   {
+    "name": "컬러 멜팅 (브라운→베이지)",
+    "hex": "#5a3e2e",
+    "hex2": "#a88866"
+   }
+  ],
+  "styles": [
+   "페이스라인 레이어드 (얼굴 주변에만 층)",
+   "하이 레이어드 컷 (버터플라이 컷)",
+   "컬 없는 블랙 스트레이트 레이어드",
+   "블랙 헤어 + 시스루 뱅으로 가볍게"
+  ],
+  "notes": "국내 매체는 F/W 키워드를 '내추럴'로 보고, 전체에 층을 많이 내기보다 얼굴 선 주변에만 층을 주는 커트를 꼽았습니다. 컬 없이 곧게 뻗은 블랙 레이어드는 중성적이고 도시적인 이미지로 소개됐습니다. 컬러는 경계 없이 자연스럽게 섞는 컬러 멜팅과 윤기 있는 짙은 브라운·블랙이 이어집니다. 해외 스타일리스트들도 겨울에 풍부하고 윤기 있는 컬러를 권했습니다.",
+  "src": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ]
+ },
+ "global": {
+  "points": [
+   "올리브영이 11월 20일 서울 홍대에 4개 층(영업면적 174평) 규모의 색조 특화 매장 '컬러 그라운드'를 열었습니다. 입점 색조 브랜드의 26%가 올리브영에 처음 들어온 브랜드이고, 올해 1~10월 홍대 지역 올리브영 매장의 외국인 매출 비중은 84%였습니다.",
+   "K팝·K드라마 영향으로 'K-헤어'를 찾는 외국인이 늘었고, 헤어 시술과 피부 관리를 묶은 관광 상품도 가격대가 다양해졌다는 보도가 있었습니다(3월·4월 보도).",
+   "외국인이 메이크업 매장에서 쇼핑한 뒤 헤어 연출까지 받는 흐름을 노려, 상권별로 영어 메뉴와 최종 가격을 준비할 만합니다."
+  ],
+  "src": [
+   4,
+   5,
+   27,
+   28
+  ]
+ },
+ "actions": [
+  {
+   "title": "수험생 메뉴는 연말까지 꾸준히",
+   "detail": "수능이 끝났으니 수험생 메뉴를 플레이스·인스타그램 상단에 고정하세요. 할인율, 대상 시술(커트 포함 여부), 기간, 수험표 원본·신분증 지참, 사전 예약 여부를 두 곳에 똑같이 적으세요. 변신 전후 사진은 본인 동의를 받고, 만 19세 미만이면 보호자 동의도 받으세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "블랙프라이데이 주간 광고는 실제 예약과 비교",
+   "detail": "11/27 전후로 광고 단가가 오르고, 메타 픽셀 변경으로 전환 수가 늘어 보일 수 있습니다. 광고 기간의 실제 예약 수(앱 예약 기록)와 비교해 예산을 조정하세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "레이어드 컷 원본 쇼츠",
+   "detail": "페이스라인 레이어드·하이 레이어드 시술 과정을 매장에서 직접 찍어 올리세요. 남의 영상을 다시 올리면 쇼츠 노출이 줄어듭니다.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "겨울 블랙·브라운 컬러 카드뉴스",
+   "detail": "'딥 블랙'·'에스프레소 브루넷'·'컬러 멜팅'처럼 이름이 있는 컬러를 매장 시술 사진과 함께 캐러셀로 만들어 상담 때 보여 주세요. 사진을 AI로 보정·합성했다면 표시하세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "외국인용 '메이크업에 맞춘 헤어' 메뉴",
+   "detail": "외국인과 젊은 층이 많은 상권이라면 스타일링·드라이 메뉴를 영어 안내와 최종 가격, 소요 시간과 함께 플레이스에 올리세요. 손님 사진을 SNS에 올릴 때는 게시 동의를 받으세요.",
+   "for": "global",
+   "route": "sns"
+  },
+  {
+   "title": "손님 태그 게시물 활용",
+   "detail": "손님이 매장을 태그한 게시물을 프로필에 보여 줄 때는 미리 동의를 받고, 개인 정보가 보이지 않는지 확인하세요.",
+   "for": "domestic",
+   "route": "sns"
+  }
+ ],
+ "watch": [
+  "블랙프라이데이(11/27)·사이버먼데이(11/30) 광고 성과",
+  "얼타 뷰티 실적 발표 (12/3 예정)",
+  "틱톡샵 플러스 확대 여부",
+  "메타 약관 개정 재추진 여부",
+  "수험생 시즌 예약 추이 (12월까지)"
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "2027학년도 수험생 할인|수능 후 할인 혜택과 이용 방법",
+   "url": "https://kbthink.com/life/card/2026-csat-discounts.html",
+   "publisher": "KB Think",
+   "date": "2026-11"
+  },
+  {
+   "id": 2,
+   "title": "도미노피자 반값에 영화 7천원…수능 끝나고 뭐 할까",
+   "url": "https://zdnet.co.kr/view/?no=20261118110536",
+   "publisher": "지디넷코리아",
+   "date": "2026-11-18"
+  },
+  {
+   "id": 3,
+   "title": "누아르헤어, 2027학년도 수능 수험생 응원… 부산 전 지점 할인 프로모션 진행",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1072329",
+   "publisher": "경상일보",
+   "date": "2026-11"
+  },
+  {
+   "id": 4,
+   "title": "올리브영, 색조 특화 매장 '컬러 그라운드 홍대' 연다",
+   "url": "https://www.insight.co.kr/news/582434",
+   "publisher": "인사이트",
+   "date": "2026-11-17"
+  },
+  {
+   "id": 5,
+   "title": "하늘 아래 다른 '핑크'",
+   "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/18/0033",
+   "publisher": "비즈워치",
+   "date": "2026-11-18"
+  },
+  {
+   "id": 6,
+   "title": "TikTok Shop Plus: paid e-commerce subscription tier",
+   "url": "https://tubefilter.com/2026/11/10/tiktok-shop-plus-ecommerce-paid-subscription-tier/",
+   "publisher": "Tubefilter",
+   "date": "2026-11-10"
+  },
+  {
+   "id": 7,
+   "title": "The Marketplace Boom (TikTok Shop Plus pilot)",
+   "url": "https://www.modernretail.co/?p=174893",
+   "publisher": "Modern Retail",
+   "date": "2026-11-09"
+  },
+  {
+   "id": 8,
+   "title": "TikTok tests shopping subscriptions",
+   "url": "https://socialmediatoday.com/news/tiktok-tests-shopping-subscriptions/874337",
+   "publisher": "Social Media Today",
+   "date": "2026-11"
+  },
+  {
+   "id": 9,
+   "title": "TikTok Shop Plus Tests A $9.99 Prime-Style Membership For Shoppers",
+   "url": "https://www.selfemployed.com/news/tiktok-shop-plus-membership-pilot-sellers-2026/",
+   "publisher": "SelfEmployed",
+   "date": "2026-11"
+  },
+  {
+   "id": 10,
+   "title": "TikTok Shop announces three-week Black Friday/Cyber Monday promotions",
+   "url": "https://www.retailbrew.com/stories/tiktok-shop-announces-three-week-black-friday-cyber-monday-promotions",
+   "publisher": "Retail Brew",
+   "date": "2026-10"
+  },
+  {
+   "id": 11,
+   "title": "TikTok Shop adds big names like Best Buy in push to become a mainstream marketplace",
+   "url": "https://www.retailbrew.com/stories/tiktok-shop-adds-big-names-like-best-buy-in-push-to-become-a-mainstream-marketplace",
+   "publisher": "Retail Brew",
+   "date": "2026"
+  },
+  {
+   "id": 12,
+   "title": "YouTube expands custom feeds and offers new partnership options",
+   "url": "https://socialmediatoday.com/news/youtube-expands-custom-feeds-and-offers-new-partnership-options/874068/",
+   "publisher": "Social Media Today",
+   "date": "2026-11"
+  },
+  {
+   "id": 13,
+   "title": "YouTube Shorts promoting original content over reposts",
+   "url": "https://www.androidauthority.com/youtube-shorts-promoting-original-content-reposts-3718668/",
+   "publisher": "Android Authority",
+   "date": "2026-10-02"
+  },
+  {
+   "id": 14,
+   "title": "YouTube just unveiled custom feeds and I'm ready to stop babysitting my home feed",
+   "url": "https://www.phonearena.com/news/youtube-just-unveiled-custom-feeds-and-im-ready-to-stop-babysitting-my-home-feed_id183556",
+   "publisher": "PhoneArena",
+   "date": "2026-09"
+  },
+  {
+   "id": 15,
+   "title": "Instagram Updates and News 2026",
+   "url": "https://metricool.com/instagram-news/",
+   "publisher": "Metricool (업계 블로그)",
+   "date": "2026-11-13"
+  },
+  {
+   "id": 16,
+   "title": "Threads app news 2026 update",
+   "url": "https://www.lilachbullock.com/threads-app-news-2026-update/",
+   "publisher": "Lilach Bullock (업계 블로그)",
+   "date": "2026-11-09"
+  },
+  {
+   "id": 17,
+   "title": "네이버지도, '플레이스 에이전트' 출시",
+   "url": "https://byline.network/2026/09/17_naver_2/",
+   "publisher": "바이라인네트워크",
+   "date": "2026-09-17"
+  },
+  {
+   "id": 18,
+   "title": "Meta Pixel will count more conversions from Nov 12 unless advertisers opt out",
+   "url": "https://ppc.land/meta-pixel-will-count-more-conversions-from-nov-12-unless-advertisers-opt-out/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 19,
+   "title": "Meta halts its Nov 20 terms that would let it crawl business websites",
+   "url": "https://ppc.land/meta-halts-its-nov-20-terms-that-would-let-it-crawl-business-websites/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 20,
+   "title": "Meta Ads Updates: November 2026 Changelog for Media Buyers",
+   "url": "https://admakeai.com/blog/meta-ads-updates-november-2026",
+   "publisher": "AdMake (업계 블로그)",
+   "date": "2026-11"
+  },
+  {
+   "id": 21,
+   "title": "미용실 예약 전 필독! ‘F/W 유행할 헤어 스타일’ 총정리",
+   "url": "https://www.allurekorea.com/?p=360787",
+   "publisher": "얼루어 코리아",
+   "date": "2026"
+  },
+  {
+   "id": 22,
+   "title": "블랙 스트레이트 레이어드 컷과 겨울 묶음 머리",
+   "url": "https://www.wkorea.com/?p=463331",
+   "publisher": "W 코리아",
+   "date": "2026"
+  },
+  {
+   "id": 23,
+   "title": "긴머리 정체기엔 ‘하이 레이어드 커트’",
+   "url": "https://www.wkorea.com/2026/01/22/%ea%b8%b4%eb%a8%b8%eb%a6%ac%eb%8a%94-%ed%8f%ac%ea%b8%b0-%eb%aa%bb-%ed%95%98%ec%a7%80%eb%a7%8c-%eb%b6%84%ec%9c%84%ea%b8%b0%eb%8a%94-%ed%99%95-%eb%b0%94%ea%be%b8%ea%b3%a0-%ec%8b%b6%ec%9d%84-%eb%95%90/",
+   "publisher": "W 코리아",
+   "date": "2026-01-22"
+  },
+  {
+   "id": 24,
+   "title": "2026년 가장 주목해야 할 헤어 트렌드, 컬러 멜팅",
+   "url": "https://www.vogue.co.kr/2026/01/02/2026%EB%85%84-%EA%B0%80%EC%9E%A5-%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC-%ED%95%A0-%ED%97%A4%EC%96%B4-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EC%BB%AC%EB%9F%AC-%EB%A9%9C%ED%8C%85/",
+   "publisher": "보그 코리아",
+   "date": "2026-01-02"
+  },
+  {
+   "id": 25,
+   "title": "I Have Top Stylists on Speed Dial—6 Winter Hair Trends They Want You to Know About",
+   "url": "https://www.whowhatwear.com/beauty/hair/winter-hair-trends-2026",
+   "publisher": "Who What Wear",
+   "date": "2026-11"
+  },
+  {
+   "id": 26,
+   "title": "From cashmere brunette to buttery bronde: Winter's hottest hair colors",
+   "url": "https://www.hola.com/us/beauty/20261105933409/cashmere-brunette-buttery-bronde-winter-hottest-hair-colors/",
+   "publisher": "HOLA! USA",
+   "date": "2026-11-05"
+  },
+  {
+   "id": 27,
+   "title": "美·유럽 관광객 필수 코스된 ‘K-미용실’…외국인 특화 헤어샵까지 등장",
+   "url": "https://www.hankyung.com/article/202603036106i",
+   "publisher": "한국경제",
+   "date": "2026-03"
+  },
+  {
+   "id": 28,
+   "title": "\"제품 넘어 서비스로\" 외국인 북적이는 K미용실",
+   "url": "https://news.mtn.co.kr/news-detail/2026042216370526721",
+   "publisher": "머니투데이방송",
+   "date": "2026-04-22"
+  },
+  {
+   "id": 29,
+   "title": "Ulta Beauty (ULTA) quote",
+   "url": "https://www.benzinga.com/quote/ULTA?getReport=1",
+   "publisher": "Benzinga",
+   "date": "2026-11-06"
+  },
+  {
+   "id": 30,
+   "title": "Ulta Beauty, Inc. (ULTA) Stock Price, News, Quote",
+   "url": "https://finance.yahoo.com/quote/ULTA/",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11-13"
+  },
+  {
+   "id": 31,
+   "title": "Coty (COTY) chart",
+   "url": "https://kr.benzinga.com/quote/COTY/charts",
+   "publisher": "Benzinga",
+   "date": "2026-11-17"
+  },
+  {
+   "id": 32,
+   "title": "Estée Lauder (EL) chart",
+   "url": "https://www.benzinga.com/quote/EL/charts",
+   "publisher": "Benzinga",
+   "date": "2026-11-09"
+  },
+  {
+   "id": 33,
+   "title": "에이피알(278470) 종목 요약",
+   "url": "https://alphasquare.co.kr/home/stock/stock-summary?code=278470",
+   "publisher": "알파스퀘어",
+   "date": "2026-11-11"
+  },
+  {
+   "id": 34,
+   "title": "Ulta Beauty Stock Rises Pre-Market After Earnings Beat: Retail Sentiment Sparkles",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ulta-beauty-stock-rises-pre-market-after-earnings-beat-retail-sentiment-sparkles/cJ9MQiIRLA",
+   "publisher": "Stocktwits",
+   "date": "2025-12"
+  }
+ ],
+ "method": "공개된 웹 자료(언론 보도, 기업 발표, 업계 블로그)를 웹 검색으로 모아 요약했습니다. 플랫폼 내부 데이터나 실시간 조회수를 직접 분석한 것은 아닙니다. 이번 주(11/16~22)에는 네이버·인스타그램·유튜브의 미용 업종 관련 새 공식 발표를 찾지 못해 가장 최근 소식을 정리했고, 인스타그램·스레드·메타 일부 내용은 업계 블로그 정리로 공식 발표를 확인하지 못했습니다. 외국인 K-헤어 보도는 3·4월 자료입니다. 올해 수험생 미용실 예약 현황이나 후기는 찾지 못했습니다. 주가는 확인된 날짜의 종가만 적었고, 이번 주 종가는 대부분 확인하지 못했습니다. 커뮤니티·댓글 반응은 공개 기사·검색 결과를 요약한 것으로, 댓글을 수집해 감성 점수를 계산한 것이 아닙니다.",
+ "stats": [
+  {
+   "value": "84%",
+   "label": "올해 1~10월 홍대 지역 올리브영 외국인 매출 비중",
+   "src": [
+    4
+   ]
+  },
+  {
+   "value": "26%",
+   "label": "컬러 그라운드 홍대 입점 색조 브랜드 중 올리브영 첫 입점 비중",
+   "src": [
+    4
+   ]
+  },
+  {
+   "value": "36%",
+   "label": "올리브영 색조 매출 최근 5년 연평균 증가율",
+   "src": [
+    4
+   ]
+  },
+  {
+   "value": "$9.99",
+   "label": "틱톡샵 플러스 월 요금 (미국 시범, 100만 명 이상 대상)",
+   "src": [
+    6,
+    7
+   ]
+  }
+ ],
+ "community": {
+  "overview": "틱톡샵 플러스에는 '할인·무료 배송 비용은 누가 내나'라는 판매자 질문이 많고, 메타 광고 실무자들은 블랙프라이데이를 앞두고 픽셀 수치 변화와 엇갈리는 약관 정보에 신경을 쓰는 분위기입니다. 외국인 방문객의 K-뷰티 체험 수요는 계속 강합니다.",
+  "platforms": [
+   {
+    "id": "tiktok",
+    "name": "틱톡샵 (판매자·쇼핑객)",
+    "tone": "mixed",
+    "keywords": [
+     "플러스 배지",
+     "비용 부담",
+     "충동구매"
+    ],
+    "voices": [
+     "10% 할인·무료 배송·즉시 환불 비용을 누가 부담하는지, 판매자가 따로 신청해야 하는지 알 수 없다는 지적",
+     "플러스 배지가 작은 판매자의 노출 순위에 영향을 줄 수 있다는 우려",
+     "대부분 충동구매라 월 요금만큼 쓸지 모르겠다는 쇼핑객 시각"
+    ],
+    "src": [
+     9,
+     8
+    ]
+   },
+   {
+    "id": "meta",
+    "name": "메타 (광고 실무자)",
+    "tone": "mixed",
+    "keywords": [
+     "픽셀 수치",
+     "블랙프라이데이",
+     "약관 혼동"
+    ],
+    "voices": [
+     "블랙프라이데이 직전에 보고 수치가 바뀌어 실제 주문과 비교가 필요하다는 반응",
+     "블로그마다 약관 시행일이 달라 혼란스럽다는 정리"
+    ],
+    "src": [
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "id": "youtube",
+    "name": "유튜브 (시청자)",
+    "tone": "positive",
+    "keywords": [
+     "맞춤 피드",
+     "추천 조절"
+    ],
+    "voices": [
+     "홈 피드를 직접 관리하지 않아도 돼 반갑다는 반응",
+     "원하는 주제로 피드를 여러 개 만들 수 있다는 점을 반김"
+    ],
+    "src": [
+     14,
+     12
+    ]
+   },
+   {
+    "id": "naver",
+    "name": "국내 소비자 (수험생)",
+    "tone": "na",
+    "keywords": [
+     "수험표 할인",
+     "기간",
+     "조건 확인"
+    ],
+    "voices": [
+     "올해 미용실 이용 후기나 예약 쏠림을 판단할 자료는 아직 부족함",
+     "할인 기간·대상·증빙 조건이 매장마다 달라 방문 전 확인하라는 안내가 많음"
+    ],
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "id": "global",
+    "name": "외국인 방문객 (기사 속 반응)",
+    "tone": "positive",
+    "keywords": [
+     "색조 쇼핑",
+     "K-헤어",
+     "체험"
+    ],
+    "voices": [
+     "홍대 올리브영 매출의 대부분을 외국인이 차지할 만큼 쇼핑 수요가 큼",
+     "K팝 스타 같은 헤어를 받으려는 외국인 손님이 늘었다는 보도"
+    ],
+    "src": [
+     4,
+     27
+    ]
+   },
+   {
+    "id": "investor",
+    "name": "투자자 커뮤니티 (스톡트윗츠·벤징가)",
+    "tone": "na",
+    "keywords": [
+     "얼타 실적 12/3",
+     "리테일 심리"
+    ],
+    "voices": [
+     "이번 주 얼타 관련 리테일 투자자 심리를 판단할 최신 자료는 찾지 못함",
+     "지난해 실적 발표 때는 예상을 넘은 직후 리테일 심리가 크게 좋아졌다는 보도가 있었음"
+    ],
+    "src": [
+     34,
+     29
+    ]
+   }
+  ],
+  "note": "각 플랫폼의 댓글을 직접 모아 수치로 분석한 것이 아닙니다. 유튜브·스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도에 드러난 반응을 요약했습니다."
+ },
+ "investor": {
+  "tone": "mixed",
+  "headline": "얼타 뷰티는 12/3 실적을 앞두고 관망, 코티는 실적 발표 후 4달러대 — 이번 주 뷰티주 큰 소식은 적음",
+  "items": [
+   {
+    "ticker": "ULTA",
+    "name": "얼타 뷰티",
+    "move": "flat",
+    "text": "11월 13일 660.66달러 마감(6일 643.17달러). 12월 3일 실적 발표 예정이며, 이번 주 종가와 새 의견 변경은 확인하지 못함",
+    "src": [
+     29,
+     30
+    ]
+   },
+   {
+    "ticker": "COTY",
+    "name": "코티",
+    "move": "up",
+    "text": "11월 17일 4.08달러 마감, 1년 전보다 약 23% 높은 수준. 다음 실적 발표는 2027년 2월 4일 예정",
+    "src": [
+     31
+    ]
+   },
+   {
+    "ticker": "EL",
+    "name": "에스티 로더",
+    "move": "flat",
+    "text": "11월 9일 113.16달러 마감, 1년 전보다 약 26% 높은 수준. 이번 주 새 소식은 찾지 못함",
+    "src": [
+     32
+    ]
+   },
+   {
+    "ticker": "APR",
+    "name": "에이피알 (메디큐브)",
+    "move": "flat",
+    "text": "11월 11일 25만 3,000원 마감. 지난주 원화 강세로 큰 폭 하락한 뒤 이번 주 종가는 확인하지 못함",
+    "src": [
+     33
+    ]
+   }
+  ],
+  "takeaway": "미국 뷰티 기업 주가는 1년 전보다 높은 수준을 유지하고 있고, 연말 쇼핑 시즌 실적(얼타 12/3)이 다음 분수령입니다. 매장 운영에는 연말 뷰티 소비가 꺾이지 않았다는 정도로 참고하면 됩니다.",
+  "note": "스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도를 바탕으로 정리했습니다. 투자 조언이 아닙니다."
+ }
+}
