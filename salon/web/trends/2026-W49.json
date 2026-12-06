@@ -1,0 +1,623 @@
+{
+ "id": "2026-W49",
+ "title": "2026년 11월 5주차 미용·뷰티 SNS 마케팅 동향",
+ "period": {
+  "from": "2026-11-30",
+  "to": "2026-12-06"
+ },
+ "published": "2026-12-07",
+ "headline": "팬톤 2027 올해의 색은 청록빛 '아쿠아 스플래시' — 블프·사이버먼데이는 역대 최대, 틱톡샵 미국 판매 84% 증가, K뷰티는 아마존 상위권",
+ "summary": [
+  "팬톤이 12월 1일 2027년 올해의 색으로 청록빛 '아쿠아 스플래시'를 발표했습니다. 2년 연속 차분한 중립색 뒤에 나온 밝은 색이라 '색이 돌아왔다'는 반응이 많고, 헤어·네일·메이크업 포인트 컬러로 활용될 전망입니다.",
+  "미국 사이버먼데이 온라인 매출은 156억 달러(+9.5%)로 하루 기준 역대 최대, 블랙프라이데이는 131억 달러(+11.1%)였습니다. 틱톡샵 미국 판매는 행사 기간 84% 늘었고, 미국 아마존 블프 뷰티 상위권은 K뷰티가 휩쓸었다는 보도가 나왔습니다.",
+  "얼타 뷰티는 3분기 매출 7.8% 증가와 세 분기 연속 연간 전망 상향으로 다음 날 주가가 크게 올랐습니다. 유튜브는 2027년 2월부터 쇼츠 수익 분배 기준을 강화하고, 이번 주 네이버·인스타그램·메타의 새 공식 발표는 찾지 못했습니다."
+ ],
+ "keywords": [
+  {
+   "k": "아쿠아 스플래시",
+   "why": "팬톤 2027 올해의 색 (12/1 발표)",
+   "src": [
+    9,
+    10
+   ]
+  },
+  {
+   "k": "색의 귀환",
+   "why": "중립색 2년 뒤 밝은 청록색",
+   "src": [
+    11,
+    12
+   ]
+  },
+  {
+   "k": "사이버먼데이 156억 달러",
+   "why": "미국 하루 온라인 매출 역대 최대",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "k": "틱톡샵 +84%",
+   "why": "미국 BFCM 행사 판매 성장",
+   "src": [
+    3,
+    5
+   ]
+  },
+  {
+   "k": "크리에이터 커머스",
+   "why": "250만 명 이상 크리에이터가 판매 견인",
+   "src": [
+    4
+   ]
+  },
+  {
+   "k": "K뷰티 아마존 TOP10",
+   "why": "미국 아마존 블프 뷰티 상위권",
+   "src": [
+    7
+   ]
+  },
+  {
+   "k": "얼타 전망 상향",
+   "why": "3분기 호실적, 연간 전망 세 번째 상향",
+   "src": [
+    14,
+    15
+   ]
+  },
+  {
+   "k": "쇼츠 수익 기준",
+   "why": "2027년 2월부터 90일 1,000만 회 조회 기준",
+   "src": [
+    17
+   ]
+  },
+  {
+   "k": "모카 애쉬 브라운",
+   "why": "겨울 니트와 어울리는 톤다운 컬러",
+   "src": [
+    22
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "naver",
+   "name": "네이버 플레이스",
+   "signal": "flat",
+   "points": [
+    "이번 주 네이버 플레이스·지도의 미용 업종 관련 새 발표는 찾지 못했습니다.",
+    "플레이스 에이전트는 예약 가능 여부와 리뷰를 반영해 장소를 추천합니다. 12월 연말·신년 예약 가능 시간을 미리 열고, 연말 휴무일을 플레이스에 정확히 적어 두세요."
+   ],
+   "src": [
+    19
+   ]
+  },
+  {
+   "id": "instagram",
+   "name": "인스타그램",
+   "signal": "flat",
+   "points": [
+    "이번 주 인스타그램의 새 공식 발표는 찾지 못했습니다.",
+    "11월 18일 발표된 스토리 수정 기능(올린 뒤 15분 안에 글자·음악·스티커 수정)이 순차 적용 중입니다. 연말 이벤트 공지 오타를 바로 고치는 데 쓸 수 있습니다."
+   ],
+   "src": [
+    18
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "유튜브 쇼츠",
+   "signal": "down",
+   "points": [
+    "유튜브는 2027년 2월 1일부터 쇼츠 광고·구독 수익을 나눠 받으려면 90일 동안 유효 쇼츠 조회 1,000만 회 이상이 필요하다고 밝혔습니다. 쇼츠 수익 배분은 크리에이터 45%입니다. 이미 파트너 프로그램에 가입한 채널은 영향을 받지 않고, 새 약관은 스튜디오에서 확인·서명합니다.",
+    "대신 유튜브 쇼핑 연계 보너스, 브랜드 협업 인센티브 등 새 수익 방법이 추가됩니다. 매장 채널은 쇼츠 수익보다 예약 유입을 목표로 두는 것이 현실적입니다."
+   ],
+   "src": [
+    17
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "틱톡",
+   "signal": "up",
+   "points": [
+    "미국 틱톡샵 블랙프라이데이·사이버먼데이 행사(11/11~30) 동안 판매가 지난해보다 84% 늘었고, 4일 주말 동안 1,000만 명 이상이 구매했습니다. 250만 명이 넘는 크리에이터가 참여해 10억 달러 이상의 판매를 이끌었다고 틱톡이 밝혔습니다(전체 매출 총액은 공개하지 않음).",
+    "올해 세포라와 함께 올리브영·닥터지 같은 K뷰티 브랜드도 미국 틱톡샵에 들어왔습니다. 국내 틱톡샵 출시 일정은 여전히 없습니다."
+   ],
+   "src": [
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "메타 광고 (인스타·페이스북)",
+   "signal": "flat",
+   "points": [
+    "사업자·광고 약관 개정은 새 시행일 없이 보류가 이어지고 있습니다. 이번 주 새 공식 발표는 찾지 못했습니다.",
+    "11월 12일부터 켜진 픽셀 '고객 기기에서 전환 측정'은 계속 적용 중입니다. 11월 광고 성과를 정리할 때 10월 이전과 단순 비교하지 말고 실제 예약 수와 함께 보세요."
+   ],
+   "src": [
+    20,
+    21
+   ]
+  }
+ ],
+ "hair": {
+  "colors": [
+   {
+    "name": "모카 애쉬 브라운",
+    "hex": "#6b5a4e"
+   },
+   {
+    "name": "코지 오트",
+    "hex": "#c8b49a"
+   },
+   {
+    "name": "시나몬 코퍼 브라운",
+    "hex": "#8a4a2b"
+   },
+   {
+    "name": "아쿠아 스플래시 계열 (포인트, 근사색)",
+    "hex": "#5fbfb8",
+    "hex2": "#2e8f8a"
+   }
+  ],
+  "styles": [
+   "글로시 마감의 톤다운 브라운",
+   "모카·시나몬 언더톤을 넣은 리치 브루넷",
+   "크리미한 블론드 (밝은 쪽 선택지)",
+   "아쿠아 계열 포인트 컬러 (이어링·부분 컬러 제안)"
+  ],
+  "notes": "국내 매체는 겨울 니트와 어울리는 '코지 오트 & 모카 애쉬 브라운'과 '시나몬 코퍼 브라운'을 추천하며, 톤다운 염색이 칙칙해 보이지 않으려면 글로스와 보습 케어가 핵심이라고 설명했습니다. 해외 매체도 은은한 모카·시나몬 언더톤의 리치 브루넷과 광택 마감을 꼽았습니다. 팬톤은 아쿠아 스플래시가 헤어·메이크업·네일에도 영향을 줄 것으로 내다봤지만, 미용실·헤어 브랜드의 구체적인 반응은 아직 찾지 못했습니다. 아쿠아 스플래시 색상값은 화면 표시용 근사색입니다.",
+  "src": [
+   22,
+   23,
+   24,
+   25,
+   9,
+   11
+  ]
+ },
+ "global": {
+  "points": [
+   "미국 아마존 블랙프라이데이 뷰티 상위 10위를 K뷰티가 대거 차지했고, 아마존 상위 100위 안의 한국 제품이 33개로 늘었다는 보도가 나왔습니다(브랜드별 매출은 미공개).",
+   "로레알이 인수한 닥터지는 미국에서 아마존과 틱톡샵부터 진출하는 등, K뷰티의 해외 판매가 소셜 커머스를 앞세우고 있습니다.",
+   "국내에서는 명동·홍대·성수에 외국인을 겨냥한 '뷰티약국'이 잇달아 문을 열고 있다는 보도가 있습니다. 외국인 동선에 있는 미용실은 쇼핑과 함께 즐기는 짧은 헤어·두피 메뉴로 접점을 만들 수 있습니다."
+  ],
+  "src": [
+   7,
+   8,
+   26
+  ]
+ },
+ "actions": [
+  {
+   "title": "아쿠아 스플래시 포인트 컬러 카드뉴스",
+   "detail": "팬톤 발표에 맞춰 '이어링 컬러'·부분 컬러처럼 작게 시도하는 아쿠아 계열 연출을 카드뉴스로 소개하세요. 탈색이 필요할 수 있다는 점과 예상 비용·시간을 함께 적고, 시안 이미지를 AI로 합성했다면 표시하세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "톤다운 + 글로스 케어 묶음 메뉴",
+   "detail": "모카 애쉬·시나몬 코퍼 브라운 염색에 글로스·보습 케어를 묶은 겨울 메뉴를 만들고, 시술 전후 사진은 손님 게시 동의를 받아 올리세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "스태프가 직접 나오는 짧은 영상",
+   "detail": "틱톡샵 성장은 크리에이터가 이끌었습니다. 매장 스태프가 연말 스타일링 팁을 직접 설명하는 15~30초 영상을 쇼츠·릴스에 올리세요. 손님이 나오면 촬영·게시 동의를 받으세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "유튜브는 예약 연결 중심으로",
+   "detail": "쇼츠 수익 기준이 높아지니, 매장 채널은 설명란과 고정 댓글에 네이버 플레이스 예약 링크를 넣어 예약 유입을 목표로 운영하세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "외국인용 K-헤어케어 소개",
+   "detail": "해외에서 K뷰티 인기가 높아, 매장에서 쓰는 국산 헤어케어 제품과 홈케어 방법을 영어로 소개하는 카드를 만드세요. 판매한다면 최종 가격을 함께 적으세요.",
+   "for": "global",
+   "route": "sns"
+  },
+  {
+   "title": "연말·신년 예약 캘린더 공지",
+   "detail": "12월 주말·연말 휴무·신년 첫 영업일을 한 장의 이미지로 만들어 플레이스와 인스타그램에 함께 올리세요. 스토리로 올렸다면 15분 안에 오타를 확인하세요.",
+   "for": "domestic",
+   "route": "sns"
+  }
+ ],
+ "watch": [
+  "아쿠아 스플래시의 헤어·네일 업계 활용과 국내 반응",
+  "연말 쇼핑 시즌 최종 결과 (어도비 12월 말 집계)",
+  "유튜브 쇼츠 수익 기준 변경 (2027-02-01 시행)",
+  "메타 약관 협의 결과와 새 시행일"
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+   "publisher": "Adobe (회사 발표)",
+   "date": "2026-12"
+  },
+  {
+   "id": 2,
+   "title": "Adobe: Cyber Monday online sales hit $15.6B, break one-day record",
+   "url": "https://chainstoreage.com/adobe-cyber-monday-online-sales-hit-156b-break-one-day-record",
+   "publisher": "Chain Store Age",
+   "date": "2026-12"
+  },
+  {
+   "id": 3,
+   "title": "TikTok Shop purchases rise 85% during its holiday campaign",
+   "url": "https://www.emarketer.com/content/tiktok-shop-black-friday-cyber-monday-livestream-sales-brands",
+   "publisher": "eMarketer",
+   "date": "2026-12"
+  },
+  {
+   "id": 4,
+   "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
+   "url": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/",
+   "publisher": "Social Media Today",
+   "date": "2026-12"
+  },
+  {
+   "id": 5,
+   "title": "TikTok Shop US sales up 84 percent in Black Friday Cyber Monday campaign",
+   "url": "https://www.netinfluencer.com/tiktok-shop-us-sales-up-84-percent-in-black-friday-cyber-monday-campaign/",
+   "publisher": "Net Influencer",
+   "date": "2026-12"
+  },
+  {
+   "id": 6,
+   "title": "TikTok Shop had a huge Black Friday weekend with $500 million of U.S. sales",
+   "url": "https://www.tubefilter.com/2025/12/04/tiktok-shop-black-friday-weekend-sales-us-uk/",
+   "publisher": "Tubefilter",
+   "date": "2025-12-04"
+  },
+  {
+   "id": 7,
+   "title": "K뷰티, 美 아마존 '블프' TOP 10 싹쓸이…유럽서도 돌풍",
+   "url": "https://news.mtn.co.kr/article/2026120214044836008",
+   "publisher": "머니투데이방송",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 8,
+   "title": "L’Oréal puts social commerce first with Dr.G US launch on TikTok Shop",
+   "url": "https://www.personalcareinsights.com/news/loreal-dr-g-tiktok-shop.html",
+   "publisher": "Personal Care Insights",
+   "date": "2026-10"
+  },
+  {
+   "id": 9,
+   "title": "What is Pantone's Color of the Year 2027? Meet Aqua Splash",
+   "url": "https://fashionunited.com/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120176035",
+   "publisher": "FashionUnited",
+   "date": "2026-12-01"
+  },
+  {
+   "id": 10,
+   "title": "팬톤 선정 2027년 올해의 컬러, 아쿠아 스플래시",
+   "url": "https://www.vogue.co.kr/2026/12/02/%ed%8c%ac%ed%86%a4-%ec%84%a0%ec%a0%95-2027%eb%85%84-%ec%98%ac%ed%95%b4%ec%9d%98-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/",
+   "publisher": "보그 코리아",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 11,
+   "title": "Pantone debuts Aqua Splash as 2027 Color of the Year",
+   "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year",
+   "publisher": "BeautyMatter",
+   "date": "2026-12"
+  },
+  {
+   "id": 12,
+   "title": "Pantone's Color of the Year 2027 gives millennials a déjà vu",
+   "url": "https://www.galaxus.ch/en/page/pantones-color-of-the-year-2027-gives-millennials-a-deja-vu-44633",
+   "publisher": "Galaxus",
+   "date": "2026-12"
+  },
+  {
+   "id": 13,
+   "title": "Pantone 2027 Color of the Year Aqua Splash: a blue-green blast from the past",
+   "url": "https://www.smithsonianmag.com/smart-news/pantone-2027-color-of-the-year-aqua-splash-a-blue-green-blast-from-the-past-180989969/",
+   "publisher": "Smithsonian",
+   "date": "2026-12"
+  },
+  {
+   "id": 14,
+   "title": "Ulta Beauty Announces Third Quarter Fiscal 2026 Results and Raises Fiscal 2026 Guidance",
+   "url": "https://ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and",
+   "publisher": "Ulta Beauty (회사 발표)",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 15,
+   "title": "Ulta Beauty stock jumps on raised guidance after third quarter",
+   "url": "https://unusualwhales.com/news/ulta-beauty-stock-jumps-raised-guidance-third-quarter-2026-12-04",
+   "publisher": "Unusual Whales",
+   "date": "2026-12-04"
+  },
+  {
+   "id": 16,
+   "title": "Ulta Beauty's traffic-led comp acceleration powers a third beat and raise, but it reinvested much of the upside",
+   "url": "https://finviz.com/news/430064/ulta-beautys-traffic-led-comp-acceleration-powers-a-third-beat-and-raise-but-it-reinvested-much-of-the-upside",
+   "publisher": "Finviz",
+   "date": "2026-12"
+  },
+  {
+   "id": 17,
+   "title": "YouTube Partner Program updates for 2027: new opportunities to earn",
+   "url": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+   "publisher": "YouTube 공식 블로그",
+   "date": "2026-08"
+  },
+  {
+   "id": 18,
+   "title": "Instagram finally lets users edit Stories after publishing, but there's a catch",
+   "url": "https://9to5mac.com/2026/11/18/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch/",
+   "publisher": "9to5Mac",
+   "date": "2026-11-18"
+  },
+  {
+   "id": 19,
+   "title": "네이버지도, '플레이스 에이전트' 출시",
+   "url": "https://byline.network/2026/09/17_naver_2/",
+   "publisher": "바이라인네트워크",
+   "date": "2026-09-17"
+  },
+  {
+   "id": 20,
+   "title": "Meta pauses updated business ad terms",
+   "url": "https://searchenginejournal.com/meta-pauses-updated-business-ad-terms/596493",
+   "publisher": "Search Engine Journal",
+   "date": "2026-11"
+  },
+  {
+   "id": 21,
+   "title": "Meta Pixel will count more conversions from Nov 12 unless advertisers opt out",
+   "url": "https://ppc.land/meta-pixel-will-count-more-conversions-from-nov-12-unless-advertisers-opt-out/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 22,
+   "title": "어두운 겨울 옷차림 속에서도 고급스러운 윤기를 유지하는 헤어 컬러",
+   "url": "https://www.allurekorea.com/?p=362574",
+   "publisher": "얼루어 코리아",
+   "date": "2026-11"
+  },
+  {
+   "id": 23,
+   "title": "From cashmere brunette to buttery bronde: Winter's hottest hair colors",
+   "url": "https://www.hola.com/us/beauty/20261105933409/cashmere-brunette-buttery-bronde-winter-hottest-hair-colors/",
+   "publisher": "HOLA! USA",
+   "date": "2026-11-05"
+  },
+  {
+   "id": 24,
+   "title": "From L.A. to Oslo—These 12 Winter Hair Trends Will Dominate IG and TikTok in 2027",
+   "url": "https://www.whowhatwear.com/beauty/hair/2026-winter-hair-trends",
+   "publisher": "Who What Wear",
+   "date": "2026"
+  },
+  {
+   "id": 25,
+   "title": "Winter 2027 hair color trends",
+   "url": "https://www.bustle.com/beauty/winter-2027-hair-color-trends",
+   "publisher": "Bustle",
+   "date": "2026"
+  },
+  {
+   "id": 26,
+   "title": "몽쥬약국 부럽지 않다…명동·홍대·성수 삼킨 '뷰티약국' 열풍",
+   "url": "https://dailypharm.com/user/news/343414",
+   "publisher": "데일리팜",
+   "date": "2026"
+  },
+  {
+   "id": 27,
+   "title": "에이피알(278470) 종목 요약",
+   "url": "https://alphasquare.co.kr/home/stock/stock-summary?code=278470",
+   "publisher": "알파스퀘어",
+   "date": "2026-11-18"
+  },
+  {
+   "id": 28,
+   "title": "e.l.f. Beauty Inc. (ELF) quote",
+   "url": "https://www.foxbusiness.com/quote?stockTicker=ELF",
+   "publisher": "Fox Business",
+   "date": "2026-11-11"
+  }
+ ],
+ "method": "공개된 웹 자료(언론 보도, 기업 발표, 업계 블로그)를 웹 검색으로 모아 요약했습니다. 플랫폼 내부 데이터나 실시간 조회수를 직접 분석한 것은 아닙니다. 틱톡샵 수치는 틱톡 발표를 전한 보도로, 독립 검증은 찾지 못했습니다. K뷰티 아마존 순위는 한 매체 보도이며 브랜드별 매출은 나오지 않았습니다. 얼타 주가(12/4 약 676.92달러, +6.4%)는 장중 기록이라 종가와 다를 수 있습니다. 이번 주 네이버·인스타그램·메타의 새 공식 발표는 찾지 못했고, 유튜브 쇼츠 기준 변경은 8월 발표 내용입니다. 아쿠아 스플래시 색상값은 근사색이며 팬톤 공식 값이 아닙니다. 에이피알·e.l.f.의 이번 주 종가는 확인하지 못했습니다. 커뮤니티·댓글 반응은 공개 기사·검색 결과를 요약한 것으로, 댓글을 수집해 감성 점수를 계산한 것이 아닙니다.",
+ "stats": [
+  {
+   "value": "$15.6B",
+   "label": "미국 사이버먼데이 온라인 매출 (+9.5%, 하루 기준 역대 최대)",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "value": "+84%",
+   "label": "틱톡샵 미국 BFCM 행사 판매 증가 (틱톡 발표)",
+   "src": [
+    3,
+    5
+   ]
+  },
+  {
+   "value": "33개",
+   "label": "미국 아마존 상위 100위 안 한국 제품 수 (블프 기간 보도)",
+   "src": [
+    7
+   ]
+  },
+  {
+   "value": "+7.8%",
+   "label": "얼타 뷰티 3분기 매출 증가 (30.8억 달러)",
+   "src": [
+    14
+   ]
+  }
+ ],
+ "community": {
+  "overview": "팬톤의 아쿠아 스플래시에는 '색이 돌아왔다'는 안도와 2000년대 민트·터키석 소품을 떠올리는 향수 섞인 반응이 많습니다. 얼타의 호실적에는 투자자들이 주가 상승으로 반응했고, 틱톡샵 성장 발표는 크리에이터 커머스의 힘을 보여 줬다는 평가입니다. 국내 연말 미용 수요와 인스타그램 반응은 판단할 자료가 부족합니다.",
+  "platforms": [
+   {
+    "id": "pantone",
+    "name": "팬톤 2027 (일반 이용자)",
+    "tone": "positive",
+    "keywords": [
+     "아쿠아 스플래시",
+     "향수",
+     "색의 귀환"
+    ],
+    "voices": [
+     "중립색이 이어진 뒤 밝은 색이 나와 반갑다는 반응",
+     "예전 민트·터키석 소품이 떠오른다는 향수 섞인 반응",
+     "한 해 넘게 인기를 이어 갈지는 지켜봐야 한다는 시각"
+    ],
+    "src": [
+     12,
+     13
+    ]
+   },
+   {
+    "id": "tiktok",
+    "name": "틱톡샵 (업계 보도)",
+    "tone": "positive",
+    "keywords": [
+     "+84%",
+     "크리에이터",
+     "라이브"
+    ],
+    "voices": [
+     "크리에이터와 라이브가 연말 판매를 이끌었다는 평가",
+     "전체 매출 총액은 공개되지 않아 비교가 어렵다는 지적"
+    ],
+    "src": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "investor",
+    "name": "투자자 (얼타 실적 반응)",
+    "tone": "positive",
+    "keywords": [
+     "전망 상향",
+     "방문객 증가",
+     "재투자"
+    ],
+    "voices": [
+     "세 분기 연속 전망 상향에 다음 날 주가가 크게 올랐다는 보도",
+     "늘어난 이익의 상당 부분을 다시 투자에 썼다는 신중한 분석"
+    ],
+    "src": [
+     15,
+     16
+    ]
+   },
+   {
+    "id": "global",
+    "name": "해외 소비자 (K뷰티)",
+    "tone": "positive",
+    "keywords": [
+     "아마존 상위권",
+     "소셜 커머스",
+     "뷰티약국"
+    ],
+    "voices": [
+     "블프 기간 미국 아마존 뷰티 상위권을 K뷰티가 휩쓸었다는 보도",
+     "국내에서도 외국인을 겨냥한 뷰티약국이 늘고 있다는 보도"
+    ],
+    "src": [
+     7,
+     26
+    ]
+   },
+   {
+    "id": "instagram",
+    "name": "인스타그램 (국내 이용자)",
+    "tone": "na",
+    "keywords": [
+     "스토리 수정",
+     "순차 적용"
+    ],
+    "voices": [
+     "스토리 수정 기능이 순차 적용 중이라 국내 이용자 반응을 판단할 자료는 부족함"
+    ],
+    "src": [
+     18
+    ]
+   },
+   {
+    "id": "naver",
+    "name": "국내 소비자 (연말 미용)",
+    "tone": "na",
+    "keywords": [
+     "연말 모임",
+     "예약"
+    ],
+    "voices": [
+     "올해 연말 미용실 예약·후기 흐름을 판단할 자료는 아직 찾지 못함"
+    ],
+    "src": [
+     19
+    ]
+   }
+  ],
+  "note": "각 플랫폼의 댓글을 직접 모아 수치로 분석한 것이 아닙니다. 유튜브·스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도에 드러난 반응을 요약했습니다. 이번 주 얼타 실적에 대한 스톡트윗츠 리테일 심리 기사는 찾지 못했습니다."
+ },
+ "investor": {
+  "tone": "positive",
+  "headline": "얼타 뷰티, 3분기 호실적과 세 번째 전망 상향으로 주가 급등 — K뷰티는 미국 블프 아마존 상위권",
+  "items": [
+   {
+    "ticker": "ULTA",
+    "name": "얼타 뷰티",
+    "move": "up",
+    "text": "3분기 매출 30.8억 달러(+7.8%), 기존점 매출 +5.8%, 주당순이익 5.90달러(+14.8%)로 예상을 넘었고 연간 주당순이익 전망을 29.05~29.25달러로 올림. 12월 4일 장중 약 676.92달러(+6.4%)",
+    "src": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "ticker": "APR",
+    "name": "에이피알 (메디큐브)",
+    "move": "flat",
+    "text": "K뷰티가 미국 아마존 블프 뷰티 상위권을 휩쓸었다는 보도가 나왔지만 메디큐브 단독 수치는 미공개. 이번 주 종가는 확인하지 못함(11월 18일 24만 2,000원)",
+    "src": [
+     7,
+     27
+    ]
+   },
+   {
+    "ticker": "ELF",
+    "name": "e.l.f. 뷰티",
+    "move": "flat",
+    "text": "이번 주 새 소식과 종가는 확인하지 못함(11월 11일 118.45달러)",
+    "src": [
+     28
+    ]
+   }
+  ],
+  "takeaway": "미국 연말 쇼핑이 역대 최대를 기록했고 얼타도 방문객 증가로 전망을 올렸습니다. 뷰티 소비가 견조하다는 신호로, 국내 매장은 연말 모임·선물 수요를 겨냥한 메뉴를 준비할 때입니다.",
+  "note": "스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도를 바탕으로 정리했습니다. 투자 조언이 아닙니다."
+ }
+}
