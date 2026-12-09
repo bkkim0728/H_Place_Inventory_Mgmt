@@ -1,0 +1,651 @@
+{
+ "id": "2026-W46",
+ "title": "2026년 11월 2주차 미용·뷰티 SNS 마케팅 동향",
+ "period": {
+  "from": "2026-11-09",
+  "to": "2026-11-15"
+ },
+ "published": "2026-11-16",
+ "headline": "수능(11/19) 사흘 앞 — 수험생 할인 행사가 시작됐고, 메타 픽셀은 11/12부터 전환을 더 많이 집계",
+ "summary": [
+  "수능이 11월 19일(목)입니다. 부산의 한 미용실 체인은 11월 9일부터 펌·염색 50% 수험생 할인을 시작했습니다(커트 제외, 사전 예약). 수험생 메뉴와 조건을 이번 주 안에 플레이스·인스타그램에 올려 둘 때입니다.",
+  "메타 픽셀의 '고객 기기에서 전환 측정' 기능이 11월 12일부터 기본으로 켜졌습니다(EU·영국 제외). 광고 보고서의 예약·구매 수가 늘어 보일 수 있으니, 실제 예약 수와 따로 비교해야 합니다.",
+  "유튜브는 긴 영상·팟캐스트에서 쇼츠를 바로 잘라내는 클립 도구를 넓혔고, 틱톡샵 미국 블랙프라이데이 행사(11/11~30)가 시작됐습니다. 해외에서는 브라운 계열 겨울 컬러가, 외국인 관광객 사이에서는 두피·헤드스파 체험이 계속 주목받습니다."
+ ],
+ "keywords": [
+  {
+   "k": "수능 D-3",
+   "why": "11/19 수능 직후 수험생 헤어 수요",
+   "src": [
+    18
+   ]
+  },
+  {
+   "k": "수험생 50%",
+   "why": "부산 체인이 11/9부터 펌·염색 할인 시작",
+   "src": [
+    19
+   ]
+  },
+  {
+   "k": "픽셀 기기 측정",
+   "why": "11/12부터 메타 픽셀 새 기능 기본 적용",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "k": "AI 광고 표시",
+   "why": "메타 생성형 도구로 만든 광고에 AI 정보 표시",
+   "src": [
+    14,
+    16
+   ]
+  },
+  {
+   "k": "클립 → 쇼츠",
+   "why": "유튜브 스튜디오에서 긴 영상 일부를 세로 쇼츠로",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "k": "틱톡샵 BFCM",
+   "why": "미국 블랙프라이데이·사이버먼데이 11/11~30",
+   "src": [
+    11
+   ]
+  },
+  {
+   "k": "헤드스파 관광",
+   "why": "외국인 두피 관리 체험 인기",
+   "src": [
+    21
+   ]
+  },
+  {
+   "k": "캐시미어 브루넷",
+   "why": "해외 겨울 헤어 컬러로 꼽힘",
+   "src": [
+    24,
+    25
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "naver",
+   "name": "네이버 플레이스",
+   "signal": "flat",
+   "points": [
+    "네이버 지도가 길찾기와 대중교통을 '이동' 탭 하나로 합쳤습니다(iOS 6.12.0부터). 실시간 버스 위치는 아직 부산·강원 일부 지역에서만 보입니다. 미용 업종에 직접 바뀐 점은 없습니다.",
+    "6월부터 외국인도 여권 인증으로 한국 휴대폰 번호 없이 네이버에서 예약·결제할 수 있습니다. 외국인 손님을 받는 매장은 플레이스 예약을 열어 두는 것이 좋습니다.",
+    "수능 직후 수험생·학부모의 미용실 검색이 늘기 쉬우니 수험생 메뉴와 예약 가능 시간을 미리 올려 두세요."
+   ],
+   "src": [
+    1,
+    2,
+    3,
+    18
+   ]
+  },
+  {
+   "id": "instagram",
+   "name": "인스타그램",
+   "signal": "flat",
+   "points": [
+    "편집 앱 Edits에 시각 효과를 직접 만드는 기능이 추가됐다는 소식이 11월 10일 전해졌습니다. 릴스용 효과를 매장 분위기에 맞게 만들 수 있습니다.",
+    "이미 올린 게시물의 그리드 순서를 바꾸거나 오디오를 바꾸는 기능이 소개되고 있습니다(업계 블로그 정리). 수험생 이벤트 게시물을 프로필 상단으로 올리는 데 쓸 수 있습니다."
+   ],
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "youtube",
+   "name": "유튜브 쇼츠",
+   "signal": "up",
+   "points": [
+    "유튜브 스튜디오의 클립 도구로 가로(16:9) 긴 영상이나 팟캐스트의 일부를 세로 쇼츠로 바로 만들 수 있게 됐습니다(11월 12일 보도). 자동 자막이 붙고, 공개 영상이면 원본 영상으로 연결됩니다.",
+    "시술 전 과정을 담은 긴 영상 하나에서 여러 개의 쇼츠를 뽑아내기 쉬워졌습니다. 미국·인도·인도네시아에서 수익 지급 기준을 20달러로 낮추는 시험도 있다는 정리가 있습니다(업계 블로그)."
+   ],
+   "src": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "tiktok",
+   "name": "틱톡",
+   "signal": "up",
+   "points": [
+    "미국 틱톡샵 블랙프라이데이·사이버먼데이 행사가 11월 11~30일 진행 중입니다. 올해 상반기 라이브 쇼핑이 두 배 넘게 늘었고 3일 배송 배지도 도입됐다는 보도가 있습니다.",
+    "지난해 블랙프라이데이 주말 미국·영국 매출은 5억 달러를 넘었습니다. 국내 틱톡샵 출시 일정은 여전히 없어, 국내 매장에는 해외 손님에게 매장을 알리는 채널로서 의미가 큽니다. 트위치도 내년 초부터 짧은 영상 업로드를 허용한다고 밝혀 숏폼 경쟁이 넓어지고 있습니다."
+   ],
+   "src": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "메타 광고 (인스타·페이스북)",
+   "signal": "up",
+   "points": [
+    "메타 픽셀의 '고객 기기에서 전환 측정' 설정이 11월 12일부터 기본으로 켜졌습니다(EU·영국 제외). 메타는 약 11만 7,700개 광고주에서 평균 3% 전환이 더 잡혔다고 밝혔습니다. 원하지 않으면 이벤트 관리자에서 픽셀별로 끌 수 있습니다.",
+    "메타의 생성형 AI 도구로 만든 광고에는 'AI 정보' 표시가 붙습니다. 지난주 전한 사업자 약관 개정은 11월 5일부터 보류된 상태 그대로입니다."
+   ],
+   "src": [
+    12,
+    13,
+    14,
+    16,
+    17
+   ]
+  }
+ ],
+ "hair": {
+  "colors": [
+   {
+    "name": "캐시미어 브루넷",
+    "hex": "#6b4a36",
+    "hex2": "#b08a68"
+   },
+   {
+    "name": "에스프레소 브루넷",
+    "hex": "#2e1f19"
+   },
+   {
+    "name": "버터리 브론드",
+    "hex": "#b5915e"
+   },
+   {
+    "name": "러셋 앰버",
+    "hex": "#8c4325"
+   }
+  ],
+  "styles": [
+   "광택을 살린 짙은 브루넷",
+   "캐러멜·베이지 하이라이트를 넣은 따뜻한 브라운",
+   "글래시 보브 (지난주에 이어)"
+  ],
+  "notes": "해외 매체들은 겨울 컬러로 광택 있는 에스프레소 브루넷, 따뜻한 코코아 톤에 베이지·캐러멜 하이라이트를 넣은 캐시미어 브루넷, 브라운과 블론드 사이의 브론드, 따뜻한 적갈색(러셋 앰버·코퍼)을 꼽았습니다. 국내에서는 지난주에 이어 광택을 살린 보브가 계속 언급됩니다. 이번 주 국내 단발 트렌드 새 기사는 찾지 못했습니다.",
+  "src": [
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ "global": {
+  "points": [
+   "헤드스파·두피 관리가 외국인 K뷰티 체험 코스로 떠올랐고, SNS 영상 조회 수가 수요를 키웠다는 분석이 나왔습니다(10월 말 보도). 서울의 한 대형 미용실 브랜드 매장은 외국인 고객이 절반 이상이라고 밝혔습니다.",
+   "한 여행 플랫폼 집계로 영어권 관광객의 헤어 카테고리 재예약률이 약 10%로 가장 높았습니다. 한 번 온 외국인 손님이 다시 찾는 흐름입니다.",
+   "외국인은 여권 인증으로 네이버 예약·결제가 가능해, 플레이스 예약을 열어 둔 매장이 외국인 손님을 받기 쉬워졌습니다."
+  ],
+  "src": [
+   2,
+   21,
+   22,
+   23
+  ]
+ },
+ "actions": [
+  {
+   "title": "수험생 메뉴는 이번 주 안에",
+   "detail": "수능(11/19) 전에 수험생 메뉴를 플레이스와 인스타그램에 똑같이 올리세요. 할인율, 대상 시술(커트 포함 여부), 기간, 수험표·신분증 지참, 사전 예약 여부를 분명히 적으세요. 시술 사진을 올릴 때는 본인 동의를 받고, 만 19세 미만이면 보호자 동의도 받으세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "메타 광고 성과는 실제 예약과 비교",
+   "detail": "11/12 이후 광고 보고서의 전환 수가 늘어 보일 수 있습니다. 광고 기간의 실제 예약 수(앱 예약 기록)와 주 1회 비교하고, 차이가 크면 이벤트 관리자에서 설정을 확인하세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "긴 시술 영상 하나로 쇼츠 여러 개",
+   "detail": "펌·염색 전 과정을 가로로 한 번 찍어 유튜브에 올리고, 클립 도구로 '전후 비교'·'마무리 스타일링' 같은 쇼츠를 2~3개 잘라내세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "AI로 만든 광고는 표시 확인",
+   "detail": "메타 생성형 도구로 배경이나 문구를 만들었다면 AI 표시가 붙습니다. 시술 결과 사진은 보정·합성하지 말고 실제 모습을 쓰세요.",
+   "for": "domestic",
+   "route": "sns"
+  },
+  {
+   "title": "외국인용 헤드스파·두피 메뉴",
+   "detail": "두피 관리·헤드스파 메뉴가 있다면 영어 안내와 최종 가격, 소요 시간을 플레이스에 올리세요. 재방문 손님을 위해 다음 방문 혜택을 안내하세요.",
+   "for": "global",
+   "route": "sns"
+  },
+  {
+   "title": "겨울 브라운 컬러 카드뉴스",
+   "detail": "'캐시미어 브루넷'·'에스프레소 브루넷'처럼 이름이 있는 컬러를 매장 시술 사진과 함께 카드뉴스로 만들어 상담 때 보여 주세요.",
+   "for": "domestic",
+   "route": "sns"
+  }
+ ],
+ "watch": [
+  "수능(11/19) 직후 수험생 예약 수요",
+  "틱톡샵 미국 블랙프라이데이(11/27)·사이버먼데이 실적",
+  "메타 픽셀 변경 후 광고 성과 수치 변화",
+  "메타 약관 개정 재추진 여부",
+  "얼타 뷰티 실적 발표 (12/3 예정)"
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "네이버 지도, '이동' 탭으로 길찾기·대중교통 통합… 실시간 버스 위치까지",
+   "url": "https://designcompass.org/2026/11/11/naver-map-move-tab-live-transit/",
+   "publisher": "디자인컴퍼스",
+   "date": "2026-11-11"
+  },
+  {
+   "id": 2,
+   "title": "네이버, 외국인 여권 인증으로 예약·결제 지원",
+   "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034359",
+   "publisher": "네이버 (회사 발표)",
+   "date": "2026-06"
+  },
+  {
+   "id": 3,
+   "title": "네이버, 외국인도 한국 번호 없이 예약·결제",
+   "url": "https://zdnet.co.kr/view/?no=20260609095838",
+   "publisher": "지디넷코리아",
+   "date": "2026-06-09"
+  },
+  {
+   "id": 4,
+   "title": "Instagram news (Edits visual effects builder)",
+   "url": "https://www.socialmediatoday.com/topic/instagram/",
+   "publisher": "Social Media Today",
+   "date": "2026-11-10"
+  },
+  {
+   "id": 5,
+   "title": "Instagram new features and updates",
+   "url": "https://napoleoncat.com/blog/instagram-new-features-and-updates/",
+   "publisher": "NapoleonCat (업계 블로그)",
+   "date": "2026-11"
+  },
+  {
+   "id": 6,
+   "title": "YouTube's Clips Tool Turns Podcast Episodes Into Shorts",
+   "url": "https://www.searchenginejournal.com/youtube-studio-clips-podcast-episodes-shorts/597408/",
+   "publisher": "Search Engine Journal",
+   "date": "2026-11-12"
+  },
+  {
+   "id": 7,
+   "title": "YouTube Studio now turns 16:9 podcast segments into vertical Shorts",
+   "url": "https://ppc.land/youtube-studio-now-turns-16-9-podcast-segments-into-vertical-shorts/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 8,
+   "title": "YouTube updates, news and features",
+   "url": "https://socialbee.com/blog/youtube-updates-news-features/",
+   "publisher": "SocialBee (업계 블로그)",
+   "date": "2026-11"
+  },
+  {
+   "id": 9,
+   "title": "Twitch to allow short-form video uploads (TwitchCon 2026)",
+   "url": "https://journalarta.com/en/2026/11/15/twitch-short-form-video-uploads-twitchcon-2026",
+   "publisher": "Journal Arta",
+   "date": "2026-11-15"
+  },
+  {
+   "id": 10,
+   "title": "TikTok Shop Black Friday weekend sales top $500M in US and UK",
+   "url": "https://www.tubefilter.com/2025/12/04/tiktok-shop-black-friday-weekend-sales-us-uk/",
+   "publisher": "Tubefilter",
+   "date": "2025-12-04"
+  },
+  {
+   "id": 11,
+   "title": "TikTok Shop US Black Friday campaign November 2026",
+   "url": "https://affiversemedia.com/tiktok-shop-us-black-friday-campaign-november-2026/",
+   "publisher": "Affiverse Media",
+   "date": "2026-11"
+  },
+  {
+   "id": 12,
+   "title": "Meta Pixel will count more conversions from Nov 12 unless advertisers opt out",
+   "url": "https://ppc.land/meta-pixel-will-count-more-conversions-from-nov-12-unless-advertisers-opt-out/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 13,
+   "title": "Meta Pixel: Measure conversions on customer devices",
+   "url": "https://relevantaudience.com/meta/meta-pixel-measure-conversions-on-customer-devices/",
+   "publisher": "Relevant Audience (업계 블로그)",
+   "date": "2026-11"
+  },
+  {
+   "id": 14,
+   "title": "Meta Pixel counts more sales from Nov 12 as AI ads go undisclosed",
+   "url": "https://ppc.land/meta-pixel-counts-more-sales-from-nov-12-as-ai-ads-go-undisclosed/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 15,
+   "title": "Meta Pixel's November 12 On-Device Conversion Update: What to Check",
+   "url": "https://captaincompliance.com/education/meta-pixel-on-device-conversions-privacy-litigation-risk/",
+   "publisher": "Captain Compliance (업계 블로그)",
+   "date": "2026-11"
+  },
+  {
+   "id": 16,
+   "title": "Sociable: Meta adds updated disclosure tags for AI-generated ads",
+   "url": "https://www.marketingdive.com/news/sociable-meta-adds-updated-disclosure-tags-for-ai-generated-ads/824833/",
+   "publisher": "Marketing Dive",
+   "date": "2026-11"
+  },
+  {
+   "id": 17,
+   "title": "Meta halts its Nov 20 terms that would let it crawl business websites",
+   "url": "https://ppc.land/meta-halts-its-nov-20-terms-that-would-let-it-crawl-business-websites/",
+   "publisher": "PPC Land",
+   "date": "2026-11"
+  },
+  {
+   "id": 18,
+   "title": "2027학년도 수능, 2026년 11월 19일 시행",
+   "url": "https://m.dhnews.co.kr/news/view/1065570979216060",
+   "publisher": "대학저널",
+   "date": "2024-08"
+  },
+  {
+   "id": 19,
+   "title": "누아르헤어, 2027학년도 수능 수험생 응원… 부산 전 지점 할인 프로모션 진행",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1072329",
+   "publisher": "경상일보",
+   "date": "2026-11"
+  },
+  {
+   "id": 20,
+   "title": "[2026수능] ‘수험표로 뭐하지?’.. 강력해진 수험생 할인혜택 총정리",
+   "url": "https://www.veritas-a.com/news/articleView.html?idxno=581262",
+   "publisher": "베리타스알파",
+   "date": "2025-11"
+  },
+  {
+   "id": 21,
+   "title": "'두피 관광'에 빠진 그들…'스칼프 케어' 뜬다",
+   "url": "https://news.nate.com/view/20261023n34511",
+   "publisher": "네이트 뉴스",
+   "date": "2026-10-23"
+  },
+  {
+   "id": 22,
+   "title": "“올해 갔는데 또 가?”... 외국인 7명 중 1명, 1년 만에 한국 다시 찾는다",
+   "url": "https://www.insight.co.kr/news/579659",
+   "publisher": "인사이트",
+   "date": "2026-10"
+  },
+  {
+   "id": 23,
+   "title": "\"한국인처럼 꾸며주세요\"…외국인 홀린 'K뷰티 체험'",
+   "url": "https://www.hankyung.com/article/202610020277g",
+   "publisher": "한국경제",
+   "date": "2026-10-02"
+  },
+  {
+   "id": 24,
+   "title": "From cashmere brunette to buttery bronde: Winter's hottest hair colors",
+   "url": "https://www.hola.com/us/beauty/20261105933409/cashmere-brunette-buttery-bronde-winter-hottest-hair-colors/",
+   "publisher": "HOLA! USA",
+   "date": "2026-11-05"
+  },
+  {
+   "id": 25,
+   "title": "Winter hair color trends 2026",
+   "url": "https://www.whowhatwear.com/beauty/hair/winter-hair-color-trends-2026",
+   "publisher": "Who What Wear",
+   "date": "2026-11"
+  },
+  {
+   "id": 26,
+   "title": "Winter 2026 Hair Color Trends: Espresso, Bronde, Copper",
+   "url": "https://www.sweetyhigh.com/read/winter-2026-hair-color-trends",
+   "publisher": "Sweety High",
+   "date": "2026-11"
+  },
+  {
+   "id": 27,
+   "title": "미용실 예약 전 무조건 정독해야 할 2026 최신 단발 트렌드",
+   "url": "https://www.elle.co.kr/article/1904074",
+   "publisher": "엘르 코리아",
+   "date": "2026"
+  },
+  {
+   "id": 28,
+   "title": "Coty Announces First Quarter Fiscal 2027 Results",
+   "url": "https://www.nasdaq.com/press-release/coty-announces-first-quarter-fiscal-year-2027-results-2026-11-04",
+   "publisher": "Nasdaq (회사 발표)",
+   "date": "2026-11-04"
+  },
+  {
+   "id": 29,
+   "title": "Coty Q1 Earnings Beat Estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coty-q1-earnings-beat-estimates-164000907.html",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11"
+  },
+  {
+   "id": 30,
+   "title": "에이피알 주가 하락 마감 (11월 13일)",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=238367",
+   "publisher": "잡포스트",
+   "date": "2026-11-13"
+  },
+  {
+   "id": 31,
+   "title": "에이피알, 고점 대비 45% 하락… 목표주가 45만원 유지",
+   "url": "https://view.asiae.co.kr/article/2026111017464655317",
+   "publisher": "아시아경제",
+   "date": "2026-11-10"
+  },
+  {
+   "id": 32,
+   "title": "에이피알 시가총액 10조 원 아래로",
+   "url": "https://www.thebk.co.kr/news/articleView.html?idxno=312612",
+   "publisher": "뷰티경제",
+   "date": "2026-11"
+  },
+  {
+   "id": 33,
+   "title": "원화 강세에 화장품 수출주 한 달 새 급락",
+   "url": "https://m.sedaily.com/article/20096777",
+   "publisher": "서울경제",
+   "date": "2026-11"
+  },
+  {
+   "id": 34,
+   "title": "Ulta Beauty, Inc. (ULTA) Stock Price, News, Quote",
+   "url": "https://finance.yahoo.com/quote/ULTA/",
+   "publisher": "Yahoo Finance",
+   "date": "2026-11-13"
+  }
+ ],
+ "method": "공개된 웹 자료(언론 보도, 기업 발표, 업계 블로그)를 웹 검색으로 모아 요약했습니다. 플랫폼 내부 데이터나 실시간 조회수를 직접 분석한 것은 아니며, 업계 블로그 수치는 추정으로 보시고 원문을 확인해 주세요. 메타 픽셀의 '평균 3% 증가'는 메타가 밝힌 수치를 업계 매체가 전한 것입니다. 유튜브 수익 지급 기준 시험과 인스타그램 게시물 편집 기능은 업계 블로그 정리로, 공식 발표를 확인하지 못했습니다. 수험생 할인 사례는 부산 한 체인의 올해 행사이며, 다른 매장의 일반적인 할인율은 지난해(2025년) 자료입니다. 외국인 두피 관리·재예약 수치는 10월 보도입니다. 해외 헤어 컬러는 미국 매체 기준이라 국내 유행과 다를 수 있습니다. 커뮤니티·댓글 반응은 공개 기사·검색 결과를 요약한 것으로, 댓글을 수집해 감성 점수를 계산한 것이 아닙니다.",
+ "stats": [
+  {
+   "value": "11월 19일",
+   "label": "2027학년도 수능 — 직후부터 수험생 시즌",
+   "src": [
+    18
+   ]
+  },
+  {
+   "value": "50%",
+   "label": "부산 한 미용실 체인의 수험생 펌·염색 할인 (11/9~12/31)",
+   "src": [
+    19
+   ]
+  },
+  {
+   "value": "+3%",
+   "label": "메타 픽셀 새 기능의 평균 전환 증가 (메타 발표)",
+   "src": [
+    12,
+    13
+   ]
+  },
+  {
+   "value": "약 10%",
+   "label": "영어권 관광객 헤어 재예약률 (여행 플랫폼 집계)",
+   "src": [
+    22
+   ]
+  }
+ ],
+ "community": {
+  "overview": "메타 픽셀 변경에는 '블랙프라이데이 직전이라 최악의 시점', '숫자 맞추기가 어려워진다'는 광고 실무자 불만이 많았지만, 무조건 끄지는 말라는 조언도 있습니다. 유튜브 클립 도구는 크리에이터들이 반기는 분위기이고, 외국인 방문객의 두피·헤어 체험 반응은 계속 좋습니다.",
+  "platforms": [
+   {
+    "id": "meta",
+    "name": "메타 (광고 실무자)",
+    "tone": "negative",
+    "keywords": [
+     "기본 켜짐",
+     "숫자 불일치",
+     "최악의 시점"
+    ],
+    "voices": [
+     "블랙프라이데이 2주 전에 보고 수치가 바뀌는 건 최악의 시점이라는 반응",
+     "실제 주문과 맞추기 어려운 '정산 악몽'이 될 거라는 우려",
+     "바로 끄기보다 실제 주문 수와 비율을 비교해 보고 결정하라는 조언"
+    ],
+    "src": [
+     14,
+     15
+    ]
+   },
+   {
+    "id": "youtube",
+    "name": "유튜브 (크리에이터)",
+    "tone": "positive",
+    "keywords": [
+     "클립",
+     "쇼츠 자동 변환",
+     "자동 자막"
+    ],
+    "voices": [
+     "긴 영상에서 쇼츠를 따로 편집하지 않아도 된다는 점을 반기는 반응",
+     "클립·쇼츠는 팟캐스트 재생목록에 넣지 말라는 안내가 공유됨"
+    ],
+    "src": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": "tiktok",
+    "name": "틱톡샵 (판매자)",
+    "tone": "mixed",
+    "keywords": [
+     "블랙프라이데이",
+     "라이브 쇼핑",
+     "3일 배송"
+    ],
+    "voices": [
+     "라이브 판매자가 크게 늘어 경쟁이 치열해졌다는 정리",
+     "빠른 배송 배지가 판매에 중요해졌다는 분석"
+    ],
+    "src": [
+     10,
+     11
+    ]
+   },
+   {
+    "id": "naver",
+    "name": "국내 소비자 (수험생)",
+    "tone": "na",
+    "keywords": [
+     "수험생 할인",
+     "수험표",
+     "사전 예약"
+    ],
+    "voices": [
+     "올해 수험생 반응을 판단할 자료는 아직 부족함",
+     "할인 정보는 기간·대상 시술·예약 조건이 매장마다 달라 확인이 필요하다는 정리가 많음"
+    ],
+    "src": [
+     19,
+     20
+    ]
+   },
+   {
+    "id": "global",
+    "name": "외국인 방문객 (기사 속 반응)",
+    "tone": "positive",
+    "keywords": [
+     "헤드스파",
+     "두피 관리",
+     "재방문"
+    ],
+    "voices": [
+     "SNS 영상을 보고 헤드스파를 일부러 찾아온다는 보도",
+     "'한국인처럼 꾸며 달라'는 체험 요청이 늘었다는 사례"
+    ],
+    "src": [
+     21,
+     23
+    ]
+   }
+  ],
+  "note": "각 플랫폼의 댓글을 직접 모아 수치로 분석한 것이 아닙니다. 유튜브·스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도에 드러난 반응을 요약했습니다."
+ },
+ "investor": {
+  "tone": "mixed",
+  "headline": "얼타 뷰티는 목표가 상향 속 반등, 코티는 '전환의 해', 에이피알은 원화 강세로 하락 지속",
+  "items": [
+   {
+    "ticker": "ULTA",
+    "name": "얼타 뷰티",
+    "move": "up",
+    "text": "11월 13일 660.66달러로 1.5% 상승 마감. 씨티(685달러)·제프리스(730달러)가 목표가를 올림. 12월 3일 실적 발표 예정",
+    "src": [
+     34
+    ]
+   },
+   {
+    "ticker": "COTY",
+    "name": "코티",
+    "move": "flat",
+    "text": "11월 4일 발표한 1분기 매출 약 15.6억 달러(1% 감소), 조정 주당순이익 0.16달러로 예상(0.12달러)을 넘었지만 회사는 올해를 '전환의 해'로 봄",
+    "src": [
+     28,
+     29
+    ]
+   },
+   {
+    "ticker": "APR",
+    "name": "에이피알 (메디큐브)",
+    "move": "down",
+    "text": "11월 13일 23만 6,000원(-2.28%). 원화 강세 속 한 달 새 약 21% 하락해 시가총액 10조 원 아래로. 한 증권사는 목표가 45만 원과 매수 의견을 유지",
+    "src": [
+     30,
+     31,
+     32,
+     33
+    ]
+   }
+  ],
+  "takeaway": "미국 뷰티 유통(얼타)에 대한 기대는 높아지고 있고, K-뷰티 주가는 환율 영향으로 흔들리고 있습니다. 매장 운영에는 연말 뷰티 소비가 여전히 탄탄하다는 신호로 볼 수 있습니다.",
+  "note": "스톡트윗츠·벤징가 페이지는 이 작업 환경에서 직접 열 수 없어, 검색 결과와 관련 보도를 바탕으로 정리했습니다. 투자 조언이 아닙니다."
+ }
+}
